@@ -63,23 +63,13 @@ docker push sadmanulhoque/demo
 | Push image         | `docker push user_name/project_name`             |
 
 
+---
 
-docker clean up c drive space
-docker system df
+## 📫 Connect with Me
+📧 **Email:** sadmnulhoque21@gmail.com  
+🌐 **LinkedIn:** [linkedin.com/in/sadmanul-hoque](https://www.linkedin.com/in/sadmanul-hoque/)  
+💾 **GitHub:** [github.com/masterArnob](https://github.com/masterArnob)
 
-docker system prune -a
+---
 
-wsl --list --verbose
-
-
-
-how to create an image
-docker build -t user_name/project_name .
-docker system df
-docker images
-
-docker login
-docker run -p 8888:5000 user_name/project_name # here 5000 is in the Dockerfile
-
-docker tag sadmanulhouqe/demo sadmanulhoque/demo
-docker push sadmanulhoque/demo
+⭐ *If you like my work, consider giving a star to your favorite repositories!*
